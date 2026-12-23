@@ -1,0 +1,25 @@
+# docker-compose -f docker-compose-be.yml up -d
+# docker-compose -f docker-compose-be.yml down
+# GET: /user
+# JHOSS | Msconfig1234
+# FABRIZIO | Zoneless1234
+version: '3'
+
+services:
+  backend:
+    image: fabrizioleonardoramirez/action:latest
+    container_name: back-end
+    ports:
+      - "8085:8085"
+    environment:
+      - PORT=8085
+      - DB_URL=jdbc:oracle:thin:@santarita_medium?TNS_ADMIN=Wallet_SantaRitaDB
+      - DB_USERNAME=FABRIZIO
+      - DB_PASSWORD=Zoneless1234
+      - DB_DRIVER=oracle.jdbc.OracleDriver
+
+# CREAR UNA RED EN ESTE COMPOSE PARA QUE SEA COMPARTIDA A FUTURO CON OTRO COMPOSE
+networks:
+  my-network:
+    name: my-network
+    driver: bridge

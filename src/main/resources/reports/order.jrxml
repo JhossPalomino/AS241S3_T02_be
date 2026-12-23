@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.21.5.final using JasperReports Library version 6.21.5-74d586df47b25dbd05bd0957999819196e59934a  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="order" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="d6fb35bd-edac-4f4e-b819-70d39415d5d0">
+	<property name="com.jaspersoft.studio.data.sql.tables" value="Im9yZGVyIiBBUyAsNDcsMTA5LDMzMTRlZmY1LTdhYTgtNDc1Yy04NDdhLTdiZTlhNmY1Yzc4Njs="/>
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="fabrizio"/>
+	<queryString language="SQL">
+		<![CDATA[SELECT "ID_ORDER",
+	"ID_USER",
+	"STATUS",
+	"ORDER_DATE",
+	"TOTAL",
+	"PAYMENT_METHOD",
+	"ACTIVE"
+FROM "order"]]>
+	</queryString>
+	<field name="ID_ORDER" class="java.math.BigDecimal">
+		<property name="com.jaspersoft.studio.field.name" value="ID_ORDER"/>
+		<property name="com.jaspersoft.studio.field.label" value="ID_ORDER"/>
+	</field>
+	<field name="ID_USER" class="java.math.BigDecimal">
+		<property name="com.jaspersoft.studio.field.name" value="ID_USER"/>
+		<property name="com.jaspersoft.studio.field.label" value="ID_USER"/>
+	</field>
+	<field name="STATUS" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="STATUS"/>
+		<property name="com.jaspersoft.studio.field.label" value="STATUS"/>
+	</field>
+	<field name="ORDER_DATE" class="java.sql.Timestamp">
+		<property name="com.jaspersoft.studio.field.name" value="ORDER_DATE"/>
+		<property name="com.jaspersoft.studio.field.label" value="ORDER_DATE"/>
+	</field>
+	<field name="TOTAL" class="java.math.BigDecimal">
+		<property name="com.jaspersoft.studio.field.name" value="TOTAL"/>
+		<property name="com.jaspersoft.studio.field.label" value="TOTAL"/>
+	</field>
+	<field name="PAYMENT_METHOD" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="PAYMENT_METHOD"/>
+		<property name="com.jaspersoft.studio.field.label" value="PAYMENT_METHOD"/>
+	</field>
+	<field name="ACTIVE" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="ACTIVE"/>
+		<property name="com.jaspersoft.studio.field.label" value="ACTIVE"/>
+	</field>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="95" splitType="Stretch">
+			<rectangle>
+				<reportElement x="-20" y="-20" width="595" height="115" backcolor="#FC9492" uuid="e375c63a-563e-4dcc-ae18-4e460b338fa8"/>
+			</rectangle>
+			<staticText>
+				<reportElement x="-20" y="-20" width="291" height="66" uuid="6ef87b76-d919-480d-924d-062b5f490fc8"/>
+				<textElement textAlignment="Left">
+					<font size="30"/>
+				</textElement>
+				<text><![CDATA[Reporte order]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="-12" y="38" width="262" height="30" uuid="644686d5-ef51-4947-b64b-1baad9cff07c"/>
+				<textElement>
+					<font size="20"/>
+				</textElement>
+				<text><![CDATA[Este reporte fue generado el:]]></text>
+			</staticText>
+			<textField pattern="MMMMM dd, yyyy">
+				<reportElement x="271" y="42" width="150" height="26" uuid="c49a5d67-78bc-4ae6-8ad9-e57cbb408fff"/>
+				<textElement>
+					<font size="15"/>
+				</textElement>
+				<textFieldExpression><![CDATA[new java.util.Date()]]></textFieldExpression>
+			</textField>
+		</band>
+	</title>
+	<columnHeader>
+		<band height="61" splitType="Stretch">
+			<rectangle>
+				<reportElement x="-20" y="0" width="39" height="21" backcolor="#E3645F" uuid="e3379361-524f-475f-809e-dd32278a61ec"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="20" y="0" width="39" height="21" backcolor="#E3645F" uuid="7b375afc-f895-47db-91b4-be20b6df8fb6"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="60" y="0" width="100" height="21" backcolor="#FC9492" uuid="c3c998dc-1a7d-4a8d-89b2-56d32b812344"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="160" y="0" width="100" height="21" backcolor="#FC9492" uuid="c434a7fd-0a4f-4462-8456-ebfd7c95ba0a"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="260" y="0" width="100" height="21" backcolor="#FC9492" uuid="302963fb-0205-40de-af25-72dd056ccb31"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="360" y="0" width="100" height="21" backcolor="#FC9492" uuid="bf42d3a3-99b2-494d-9999-1b3101bac983"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="460" y="0" width="100" height="21" backcolor="#FC9492" uuid="41460b01-790d-4e79-879b-16e6c35a860d"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="-20" y="20" width="39" height="21" backcolor="#E3645F" uuid="938f2870-7fd6-4ec5-bf13-fe5ecfb7624a"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="160" y="20" width="100" height="21" backcolor="#FC9492" uuid="191fb2de-a159-4a92-b9f4-fd72c141c680"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="60" y="20" width="100" height="21" backcolor="#FC9492" uuid="3dfe348e-8951-45ba-ada4-f2b7cee63e7e"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="460" y="20" width="100" height="21" backcolor="#FC9492" uuid="dc5ee26b-dc07-418d-8a5e-062f8791538d"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="260" y="20" width="100" height="21" backcolor="#FC9492" uuid="e54a2271-f7d5-478a-878b-0dcd4a50d1bf"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="360" y="20" width="100" height="21" backcolor="#FC9492" uuid="decaf443-7520-4156-9953-6716c677bf0a"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="20" y="20" width="39" height="21" backcolor="#E3645F" uuid="7a40ccca-9a77-428b-8dd2-0ba01d34d64c"/>
+			</rectangle>
+			<staticText>
+				<reportElement x="-20" y="0" width="40" height="21" uuid="81dc548e-741c-4246-a61b-f07f547b8470"/>
+				<text><![CDATA[ID order]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="19" y="0" width="40" height="21" uuid="8a0a66b7-7242-47b4-a2d1-a106ef1a7064"/>
+				<text><![CDATA[ID user]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="80" y="-1" width="50" height="21" uuid="5f72b624-2795-4452-9395-a12405800a1f"/>
+				<text><![CDATA[ESTADO]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="170" y="0" width="80" height="21" uuid="462dbadf-7e32-4ab8-859b-8e86bf9d4515"/>
+				<text><![CDATA[Fecha.Orden]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="290" y="-1" width="50" height="21" uuid="0eef366e-e152-4812-bbc6-294c4b994977"/>
+				<text><![CDATA[TOTAL]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="370" y="0" width="80" height="21" uuid="8293c523-6d29-428c-8856-0a377fa09bee"/>
+				<text><![CDATA[METODO PAGO]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="480" y="0" width="50" height="21" uuid="4bd0e13c-9a19-4b3c-b2f1-2b448ddc32e8"/>
+				<text><![CDATA[ACTIVO]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="-20" y="20" width="40" height="21" uuid="f5672a61-5b1f-47e0-b3f7-117ea8027dd1"/>
+				<textFieldExpression><![CDATA[$F{ID_ORDER}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="20" y="20" width="40" height="21" uuid="940367e3-199e-4606-9e40-e948e73e0ddd"/>
+				<textFieldExpression><![CDATA[$F{ID_USER}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="60" y="20" width="100" height="21" uuid="46abe737-3f71-4305-a48c-7035551e6e0a"/>
+				<textFieldExpression><![CDATA[$F{STATUS}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="160" y="21" width="100" height="20" uuid="3a5b2434-c6dc-4063-9cb8-4d72be3b3e90"/>
+				<textFieldExpression><![CDATA[$F{ORDER_DATE}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="260" y="21" width="100" height="20" uuid="c80998d1-a626-4ef1-91c2-ab7c1daa83ea"/>
+				<textFieldExpression><![CDATA[$F{TOTAL}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="360" y="20" width="100" height="21" uuid="1787acfc-5cb0-491c-bc02-9475eafb380e"/>
+				<textFieldExpression><![CDATA[$F{PAYMENT_METHOD}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="460" y="21" width="100" height="20" uuid="4d14b75f-372d-4c93-bed2-add8436e450f"/>
+				<textFieldExpression><![CDATA[$F{ACTIVE}]]></textFieldExpression>
+			</textField>
+		</band>
+	</columnHeader>
+	<pageFooter>
+		<band height="82" splitType="Stretch">
+			<rectangle>
+				<reportElement x="-20" y="17" width="595" height="49" backcolor="#FC9492" uuid="28303cf0-e1e3-4858-94ec-20b4853061c1"/>
+			</rectangle>
+			<textField>
+				<reportElement x="520" y="20" width="40" height="30" uuid="30484deb-bab7-4359-b355-cc052314077d"/>
+				<textFieldExpression><![CDATA[$V{PAGE_NUMBER}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="-12" y="19" width="262" height="30" uuid="d818b226-9b85-4df6-a0c0-06d4cf8b5763"/>
+				<textElement>
+					<font size="12"/>
+				</textElement>
+				<text><![CDATA[Con cariño desde Santa Rita]]></text>
+			</staticText>
+		</band>
+	</pageFooter>
+</jasperReport>

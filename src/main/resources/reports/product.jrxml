@@ -1,0 +1,200 @@
+<!-- Created with Jaspersoft Studio version 7.0.3.final using JasperReports Library version 7.0.3-41034ca841d452f3305ba55b9042260aaa1ab5dd  -->
+<jasperReport name="product" language="java" pageWidth="842" pageHeight="595" orientation="Landscape" columnWidth="802" leftMargin="20" rightMargin="20" topMargin="0" bottomMargin="0" uuid="8e4d077a-b7b8-4c42-aa71-c1c2917b9de6">
+	<property name="com.jaspersoft.studio.data.sql.tables" value="IlBST0RVQ1QiIEFTICw2NCwxMzEsNzg4OGVmNjMtNGJkMy00OWI1LWE3YTItMjU2MThiMGZjMjNi&#xa;Ow=="/>
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="Santarita"/>
+	<style name="Title" forecolor="#FFFFFF" fontName="SansSerif" fontSize="50.0" bold="false"/>
+	<style name="SubTitle" forecolor="#CCCCCC" fontName="SansSerif" fontSize="18.0" bold="false"/>
+	<style name="Column header" forecolor="#666666" fontName="SansSerif" fontSize="14.0" bold="true"/>
+	<style name="Detail" mode="Transparent" fontName="SansSerif"/>
+	<style name="Row" mode="Transparent" fontName="SansSerif" pdfFontName="Times-Roman">
+		<conditionalStyle mode="Opaque" backcolor="#F0EFEF">
+			<conditionExpression><![CDATA[$V{REPORT_COUNT}%2 == 0]]></conditionExpression>
+		</conditionalStyle>
+	</style>
+	<query language="SQL"><![CDATA[SELECT "ID_PRODUCT",
+	"ID_CATEGORY",
+	"PRODUCT_NAME",
+	"DESCRIPTION",
+	"PRICE",
+	"STOCK",
+	"EXPIRATION_DATE",
+	"ACTIVE"
+FROM "PRODUCT"]]></query>
+	<field name="id_product" class="java.lang.Integer">
+		<property name="com.jaspersoft.studio.field.name" value="id_product"/>
+		<property name="com.jaspersoft.studio.field.label" value="id_product"/>
+	</field>
+	<field name="id_category" class="java.lang.Integer">
+		<property name="com.jaspersoft.studio.field.name" value="id_category"/>
+		<property name="com.jaspersoft.studio.field.label" value="id_category"/>
+	</field>
+	<field name="product_name" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="product_name"/>
+		<property name="com.jaspersoft.studio.field.label" value="product_name"/>
+	</field>
+	<field name="description" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="description"/>
+		<property name="com.jaspersoft.studio.field.label" value="description"/>
+	</field>
+	<field name="price" class="java.math.BigDecimal">
+		<property name="com.jaspersoft.studio.field.name" value="price"/>
+		<property name="com.jaspersoft.studio.field.label" value="price"/>
+	</field>
+	<field name="stock" class="java.lang.Integer">
+		<property name="com.jaspersoft.studio.field.name" value="stock"/>
+		<property name="com.jaspersoft.studio.field.label" value="stock"/>
+	</field>
+	<field name="expiration_date" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="expiration_date"/>
+		<property name="com.jaspersoft.studio.field.label" value="expiration_date"/>
+	</field>
+	<field name="active" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="active"/>
+		<property name="com.jaspersoft.studio.field.label" value="active"/>
+	</field>
+	<background splitType="Stretch"/>
+	<title height="109" splitType="Stretch">
+		<element kind="rectangle" uuid="19f9c49a-8041-4b73-bb08-e440976c71a0" x="-21" y="-1" width="843" height="108" backcolor="#E1BEBF">
+			<pen lineWidth="0.0"/>
+		</element>
+		<element kind="staticText" uuid="c3626b33-29ca-4ffd-a42b-e557312ffe7e" x="22" y="16" width="382" height="50" forecolor="#CC7081" fontName="SansSerif" fontSize="30.0" bold="true" hTextAlign="Left">
+			<text><![CDATA[Reporte de productos]]></text>
+		</element>
+		<element kind="staticText" uuid="4c9e256e-9f88-4946-86e9-225de9d73dc0" x="22" y="73" width="228" height="20" forecolor="#AD6D73" fontName="SansSerif" fontSize="15.0" bold="false" hTextAlign="Left" vTextAlign="Bottom">
+			<text><![CDATA[este reporte fue generado en:]]></text>
+		</element>
+		<element kind="textField" uuid="7ff192bc-058d-4acd-a364-891f23df7ac1" x="226" y="73" width="194" height="20" forecolor="#AD6D73" fontName="SansSerif" fontSize="15.0" pattern="MMMM d, yyyy" hTextAlign="Left" vTextAlign="Bottom">
+			<expression><![CDATA[new java.util.Date()]]></expression>
+		</element>
+		<element kind="image" uuid="ca0adff4-0f39-4b90-947e-82bbcc42a0d5" x="540" y="14" width="237" height="79">
+			<expression><![CDATA["https://drive.google.com/uc?id=1BHplq0DaSpBsD7gF74t6mr5rIEVoxg9w"]]></expression>
+		</element>
+	</title>
+	<pageHeader splitType="Stretch"/>
+	<columnHeader height="43" splitType="Stretch">
+		<element kind="rectangle" uuid="517c187e-7e59-439c-b7bc-83ecf467cb24" x="9" y="8" width="75" height="35" forecolor="#FFFFFF" backcolor="#CC7078">
+			<pen lineWidth="2.0"/>
+		</element>
+		<element kind="staticText" uuid="3bda2ca0-af98-4c56-a166-fb352cd039ce" x="16" y="9" width="60" height="33" forecolor="#FFFFFF" fontSize="12.0" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[ID]]></text>
+		</element>
+		<element kind="rectangle" uuid="33413857-67e8-4f4c-8295-478d99e844e7" x="83" y="8" width="85" height="35" forecolor="#FFFFFF" backcolor="#EFD1D3">
+			<pen lineWidth="2.0"/>
+		</element>
+		<element kind="staticText" uuid="d8f53ac0-7267-46bb-a254-9bc0de6019fe" x="89" y="9" width="72" height="33" forecolor="#CC7078" backcolor="#EFD1D3" fontSize="12.0" bold="false" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[Categoria]]></text>
+		</element>
+		<element kind="rectangle" uuid="bbda47b2-a3f8-4112-9d15-5fb0fb2f3b79" x="168" y="8" width="111" height="35" forecolor="#FFFFFF" backcolor="#EFD1D3">
+			<pen lineWidth="2.0"/>
+		</element>
+		<element kind="staticText" uuid="a8c489bc-a382-4c1b-afa4-91b2785a89ec" x="176" y="9" width="99" height="33" forecolor="#CC7078" backcolor="#EFD1D3" fontSize="12.0" bold="false" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[Categoria]]></text>
+		</element>
+		<element kind="rectangle" uuid="f71c2aef-3127-46b2-8262-bfe24c62b0ef" x="279" y="8" width="196" height="35" forecolor="#FFFFFF" backcolor="#EFD1D3">
+			<pen lineWidth="2.0"/>
+		</element>
+		<element kind="rectangle" uuid="12b783de-9c6a-4920-b331-a0663fda42fc" x="475" y="8" width="75" height="35" forecolor="#FFFFFF" backcolor="#EFD1D3">
+			<pen lineWidth="2.0"/>
+		</element>
+		<element kind="rectangle" uuid="476f9ef0-0219-430b-810b-6128d327fed6" x="550" y="8" width="67" height="35" forecolor="#FFFFFF" backcolor="#EFD1D3">
+			<pen lineWidth="2.0"/>
+		</element>
+		<element kind="rectangle" uuid="43a5aeb8-19e5-4093-87bd-f66455cbfdfc" x="617" y="8" width="103" height="35" forecolor="#FFFFFF" backcolor="#EFD1D3">
+			<pen lineWidth="2.0"/>
+		</element>
+		<element kind="rectangle" uuid="1bfda58a-425a-4179-b349-3e2e5ad87b66" x="720" y="8" width="75" height="35" forecolor="#FFFFFF" backcolor="#EFD1D3">
+			<pen lineWidth="2.0"/>
+		</element>
+		<element kind="staticText" uuid="a7de91c6-659f-46be-925c-094486302793" x="328" y="9" width="99" height="33" forecolor="#CC7078" backcolor="#EFD1D3" fontSize="12.0" bold="false" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[Descripcion]]></text>
+		</element>
+		<element kind="staticText" uuid="c18cb7a8-2c49-4893-831f-b047be96c108" x="482" y="9" width="60" height="33" forecolor="#CC7078" backcolor="#EFD1D3" fontSize="12.0" bold="false" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[Precio]]></text>
+		</element>
+		<element kind="staticText" uuid="2b621267-0b7f-4f06-aa06-ab649e1d67e2" x="559" y="9" width="47" height="33" forecolor="#CC7078" backcolor="#EFD1D3" fontSize="12.0" bold="false" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[Stock]]></text>
+		</element>
+		<element kind="staticText" uuid="5cfde376-53da-4656-a18b-dd011ab864c7" x="623" y="9" width="90" height="33" forecolor="#CC7078" backcolor="#EFD1D3" fontSize="12.0" bold="false" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[Expiracion]]></text>
+		</element>
+		<element kind="staticText" uuid="ecbae01f-5911-490b-afff-6b8916aafbdb" x="730" y="9" width="55" height="33" forecolor="#CC7078" backcolor="#EFD1D3" fontSize="12.0" bold="false" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[Activo]]></text>
+		</element>
+		<property name="com.jaspersoft.studio.unit.height" value="px"/>
+	</columnHeader>
+	<detail>
+		<band height="31" splitType="Stretch">
+			<element kind="rectangle" uuid="f5992f01-bfdb-4d69-821e-d27c34fcb63d" x="721" y="1" width="75" height="30" forecolor="#FFFFFF" backcolor="#FEE9E3">
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<pen lineWidth="2.0"/>
+			</element>
+			<element kind="rectangle" uuid="f5a15b6b-eaef-4a5b-9cab-21e0427fd2ba" x="618" y="1" width="103" height="30" forecolor="#FFFFFF" backcolor="#FEE9E3">
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<pen lineWidth="2.0"/>
+			</element>
+			<element kind="rectangle" uuid="531e2b26-a94a-44e5-a93a-987bb66c1328" x="551" y="1" width="67" height="30" forecolor="#FFFFFF" backcolor="#FEE9E3">
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<pen lineWidth="2.0"/>
+			</element>
+			<element kind="rectangle" uuid="7eabf549-a738-4909-abd9-4029e7d53d55" x="476" y="1" width="75" height="30" forecolor="#FFFFFF" backcolor="#FEE9E3">
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<pen lineWidth="2.0"/>
+			</element>
+			<element kind="rectangle" uuid="00053d39-b1cf-408d-9783-36bc4013d3f1" x="280" y="1" width="196" height="30" forecolor="#FFFFFF" backcolor="#FEE9E3">
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<pen lineWidth="2.0"/>
+			</element>
+			<element kind="rectangle" uuid="847905a7-4272-4b98-b0cd-2c7d0b508edc" x="169" y="1" width="111" height="30" forecolor="#FFFFFF" backcolor="#FEE9E3">
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<pen lineWidth="2.0"/>
+			</element>
+			<element kind="rectangle" uuid="9cefccbe-e373-4473-9536-30e2e429a5ae" x="84" y="1" width="85" height="30" forecolor="#FFFFFF" backcolor="#FEE9E3">
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<pen lineWidth="2.0"/>
+			</element>
+			<element kind="rectangle" uuid="751299b0-67b8-4cfe-b38a-53b3be6e3bd5" x="10" y="1" width="75" height="30" forecolor="#FFFFFF" backcolor="#D9B6B7">
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<pen lineWidth="2.0"/>
+			</element>
+			<element kind="textField" uuid="2bec92f6-4271-4837-9d0f-20f9f778efea" x="11" y="1" width="72" height="30" fontSize="9.0" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$F{id_product}]]></expression>
+			</element>
+			<element kind="textField" uuid="c8885578-7123-422c-99e8-43ca4346c23d" x="85" y="1" width="83" height="30" fontSize="9.0" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$F{id_category}]]></expression>
+			</element>
+			<element kind="textField" uuid="828692ab-c44a-4870-bce9-a616baf2367d" x="169" y="1" width="110" height="30" fontSize="9.0" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$F{product_name}]]></expression>
+			</element>
+			<element kind="textField" uuid="83d7062b-eda0-4dc4-8095-cb3fbc95f95b" x="280" y="1" width="194" height="30" fontSize="9.0" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$F{description}]]></expression>
+			</element>
+			<element kind="textField" uuid="3a157b54-c1cb-4363-adf2-78db5c0c331b" x="476" y="1" width="75" height="30" fontSize="9.0" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$F{price}]]></expression>
+			</element>
+			<element kind="textField" uuid="7f06e30c-eac4-44ab-b791-890c5a9d5a25" x="552" y="1" width="66" height="30" fontSize="9.0" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$F{stock}]]></expression>
+			</element>
+			<element kind="textField" uuid="39154ef9-5bc2-4d80-9f84-5a1672a56320" x="618" y="1" width="103" height="30" fontSize="9.0" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$F{expiration_date}]]></expression>
+			</element>
+			<element kind="textField" uuid="32cdfce4-eafd-46c3-9918-f8d99510b62b" x="721" y="1" width="75" height="30" fontSize="9.0" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$F{active}]]></expression>
+			</element>
+		</band>
+	</detail>
+	<pageFooter height="48" splitType="Stretch">
+		<element kind="rectangle" uuid="dc7b9270-feda-43f7-a1da-5b1b864038cc" x="-20" y="5" width="842" height="42" backcolor="#E1BEBF">
+			<pen lineWidth="0.0"/>
+		</element>
+		<element kind="textField" uuid="d8cbff11-6cf2-4e95-9263-10aa3481f2ae" x="552" y="11" width="188" height="30" forecolor="#AD6D73" markup="styled" fontName="SansSerif" fontSize="10.0" bold="true" hTextAlign="Right" vTextAlign="Middle">
+			<expression><![CDATA["Pagina " + $V{PAGE_NUMBER}]]></expression>
+		</element>
+		<element kind="textField" uuid="305b3718-4221-4e2a-9c75-b1b1adf2faea" x="740" y="11" width="53" height="30" forecolor="#AD6D73" markup="styled" fontName="SansSerif" fontSize="10.0" evaluationTime="Report" bold="true" hTextAlign="Left" vTextAlign="Middle">
+			<expression><![CDATA[" de " + $V{PAGE_NUMBER}]]></expression>
+		</element>
+		<element kind="staticText" uuid="4c7c88f0-870f-4fd3-99d8-e5c656393a34" x="8" y="11" width="301" height="30" forecolor="#B98084" fontName="SansSerif" fontSize="9.0" bold="true" hTextAlign="Left" vTextAlign="Middle">
+			<text><![CDATA[Hecho con mucho amor - Farmacia santa rita 2025]]></text>
+		</element>
+	</pageFooter>
+	<summary splitType="Stretch"/>
+</jasperReport>

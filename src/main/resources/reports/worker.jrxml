@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.21.5.final using JasperReports Library version 6.21.5-74d586df47b25dbd05bd0957999819196e59934a  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="worker" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="cf5539cc-4545-4093-affd-b1e7fe1ac7f1">
+	<property name="com.jaspersoft.studio.data.sql.tables">
+		<![CDATA[IldPUktFUiIgQVMgLDExNSwxNTksZDc5ZTIyNjktYzc2Yy00YmI0LWJiYmQtYWFkMjczZjA1N2Ew
+Ow==]]>
+	</property>
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="fabrizio"/>
+	<queryString language="SQL">
+		<![CDATA[SELECT "ID_USER",
+	"ID_WORKER",
+	"ID_ROL",
+	"PASSWORD",
+	"USERNAME"
+FROM "WORKER"]]>
+	</queryString>
+	<field name="ID_USER" class="java.math.BigDecimal">
+		<property name="com.jaspersoft.studio.field.name" value="ID_USER"/>
+		<property name="com.jaspersoft.studio.field.label" value="ID_USER"/>
+	</field>
+	<field name="ID_WORKER" class="java.math.BigDecimal">
+		<property name="com.jaspersoft.studio.field.name" value="ID_WORKER"/>
+		<property name="com.jaspersoft.studio.field.label" value="ID_WORKER"/>
+	</field>
+	<field name="ID_ROL" class="java.math.BigDecimal">
+		<property name="com.jaspersoft.studio.field.name" value="ID_ROL"/>
+		<property name="com.jaspersoft.studio.field.label" value="ID_ROL"/>
+	</field>
+	<field name="PASSWORD" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="PASSWORD"/>
+		<property name="com.jaspersoft.studio.field.label" value="PASSWORD"/>
+	</field>
+	<field name="USERNAME" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="USERNAME"/>
+		<property name="com.jaspersoft.studio.field.label" value="USERNAME"/>
+	</field>
+	<variable name="ID_USER1" class="java.lang.Integer" resetType="Column" calculation="Count">
+		<variableExpression><![CDATA[$F{ID_USER}]]></variableExpression>
+	</variable>
+	<variable name="ID_USER2" class="java.math.BigDecimal" resetType="Column" calculation="First">
+		<variableExpression><![CDATA[$F{ID_USER}]]></variableExpression>
+	</variable>
+	<variable name="ID_USER3" class="java.lang.Integer" resetType="Column" calculation="DistinctCount">
+		<variableExpression><![CDATA[$F{ID_USER}]]></variableExpression>
+	</variable>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="95" splitType="Stretch">
+			<rectangle>
+				<reportElement x="-20" y="-20" width="595" height="115" backcolor="#FC9492" uuid="b32b7a15-2bf0-4794-8ff4-5fa6992fd40e"/>
+			</rectangle>
+			<staticText>
+				<reportElement x="-20" y="-20" width="291" height="66" uuid="f78d69a3-3e06-489b-adc6-a949d27824aa"/>
+				<textElement textAlignment="Left">
+					<font size="30"/>
+				</textElement>
+				<text><![CDATA[Reporte Worker]]></text>
+			</staticText>
+			<textField pattern="MMMMM dd, yyyy">
+				<reportElement x="271" y="42" width="150" height="26" uuid="4a28da40-2832-47c6-b624-ab6713aa1815"/>
+				<textElement>
+					<font size="15"/>
+				</textElement>
+				<textFieldExpression><![CDATA[new java.util.Date()]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="-12" y="38" width="262" height="30" uuid="2e058491-e0ca-4b30-a0a2-bf2322c621bf"/>
+				<textElement>
+					<font size="20"/>
+				</textElement>
+				<text><![CDATA[Este reporte fue generado el:]]></text>
+			</staticText>
+		</band>
+	</title>
+	<columnHeader>
+		<band height="91" splitType="Stretch">
+			<rectangle>
+				<reportElement x="30" y="-1" width="51" height="21" backcolor="#E3645F" uuid="e7f77431-2a87-4cfd-8a11-149a090da281"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="249" y="-1" width="140" height="21" backcolor="#FC9492" uuid="7ab2cf19-dc5e-4f5a-888a-5f6a06503e49"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="81" y="-1" width="39" height="21" backcolor="#E3645F" uuid="7c10191a-3f66-4aa8-b18b-6cdc38959bb7"/>
+			</rectangle>
+			<staticText>
+				<reportElement x="30" y="0" width="51" height="21" uuid="83d2fa0f-e0a2-4b94-9bbd-eb5969c0ca52"/>
+				<text><![CDATA[ID worker]]></text>
+			</staticText>
+			<rectangle>
+				<reportElement x="120" y="-1" width="129" height="21" backcolor="#FC9492" uuid="71d0c1e2-2217-4a1c-941d-cc9de24db45b"/>
+			</rectangle>
+			<staticText>
+				<reportElement x="150" y="0" width="70" height="21" uuid="94ff18cc-86c1-4551-8835-2e2f92c7de18"/>
+				<text><![CDATA[USERNAME]]></text>
+			</staticText>
+			<rectangle>
+				<reportElement x="-20" y="-1" width="50" height="21" backcolor="#E3645F" uuid="2939e820-0e4f-4574-b3ac-39869112966d"/>
+			</rectangle>
+			<staticText>
+				<reportElement x="85" y="-1" width="30" height="21" uuid="35acf327-0ea3-4444-bb79-eac1c4a32e8c"/>
+				<text><![CDATA[ID rol]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="-20" y="0" width="50" height="21" uuid="558c7672-e1ce-4855-86f9-b0c6d5e0c6fe"/>
+				<text><![CDATA[ID user]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="280" y="-1" width="70" height="21" uuid="14ab0baf-34b5-40e1-a525-5ca1f1de6cb2"/>
+				<text><![CDATA[PASSWORD]]></text>
+			</staticText>
+			<rectangle>
+				<reportElement x="120" y="20" width="129" height="21" backcolor="#FC9492" uuid="28fee26e-044d-4e19-83c6-6aeb1155ab9f"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="249" y="20" width="140" height="21" backcolor="#FC9492" uuid="ce02c8a8-3842-42d4-810d-298544476c8c"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="30" y="20" width="51" height="21" backcolor="#E3645F" uuid="b62b6bff-fa65-4e29-b7e7-65539ba31877"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="81" y="20" width="39" height="21" backcolor="#E3645F" uuid="b07c3a94-65b9-4dfe-951c-9b652ab17611"/>
+			</rectangle>
+			<textField>
+				<reportElement x="30" y="20" width="51" height="21" uuid="5333ea57-f998-414c-b696-2eeda5c96cc7"/>
+				<textFieldExpression><![CDATA[$F{ID_WORKER}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="80" y="20" width="40" height="21" uuid="1900d0fc-a1ca-4eda-b03b-47b49361044a"/>
+				<textFieldExpression><![CDATA[$F{ID_ROL}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="130" y="20" width="100" height="20" uuid="72b1df34-ad68-424b-a36e-ac8cf3aabfce"/>
+				<textFieldExpression><![CDATA[$F{USERNAME}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="260" y="20" width="100" height="20" uuid="36485120-f12a-4b9c-8e25-8fbf04e03211"/>
+				<textFieldExpression><![CDATA[$F{PASSWORD}]]></textFieldExpression>
+			</textField>
+			<rectangle>
+				<reportElement x="-20" y="20" width="50" height="21" backcolor="#E3645F" uuid="26889193-2ced-43e3-ae8b-53434975d468"/>
+			</rectangle>
+			<textField>
+				<reportElement x="-20" y="21" width="50" height="19" uuid="c2f28685-b2f7-4b63-9eff-b023b4551cb2"/>
+				<textFieldExpression><![CDATA[$F{ID_USER}]]></textFieldExpression>
+			</textField>
+		</band>
+	</columnHeader>
+	<pageFooter>
+		<band height="82" splitType="Stretch">
+			<rectangle>
+				<reportElement x="-20" y="20" width="595" height="49" backcolor="#FC9492" uuid="2cc89bfc-a1a0-4d35-90b2-e33eb7def343"/>
+			</rectangle>
+			<textField>
+				<reportElement x="520" y="30" width="40" height="30" uuid="3fdbec4a-da08-4119-8599-0be327db5855"/>
+				<textFieldExpression><![CDATA[$V{PAGE_NUMBER}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="-12" y="29" width="262" height="30" uuid="12328069-ee56-4952-888d-ca322355b7d8"/>
+				<textElement>
+					<font size="12"/>
+				</textElement>
+				<text><![CDATA[Con cariño desde Santa Rita]]></text>
+			</staticText>
+		</band>
+	</pageFooter>
+</jasperReport>
