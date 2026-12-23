@@ -1,0 +1,191 @@
+<!-- Created with Jaspersoft Studio version 7.0.3.final using JasperReports Library version 7.0.3-41034ca841d452f3305ba55b9042260aaa1ab5dd  -->
+<jasperReport name="santarita2" language="java" pageWidth="842" pageHeight="612" orientation="Landscape" columnWidth="802" leftMargin="20" rightMargin="20" topMargin="0" bottomMargin="0" uuid="f60cbfe7-b26e-4db0-a4ac-4ca2f56432ee">
+	<property name="com.jaspersoft.studio.data.sql.SQLQueryDesigner.sash.w1" value="467"/>
+	<property name="com.jaspersoft.studio.data.sql.SQLQueryDesigner.sash.w2" value="521"/>
+	<property name="com.jaspersoft.studio.data.sql.tables" value="ZGJvLnByb2R1Y3QgLDE1LDE1LDk3ODQxZGJjLWUyMzItNGRhOC1iZjRkLTM0NjZhMGM4NjlmOTs="/>
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="santarita"/>
+	<style name="Title" forecolor="#FFFFFF" fontName="Times New Roman" fontSize="50.0" bold="false"/>
+	<style name="SubTitle" forecolor="#CCCCCC" fontName="Times New Roman" fontSize="18.0" bold="false"/>
+	<style name="Column header" forecolor="#666666" fontName="Times New Roman" fontSize="14.0" bold="true"/>
+	<style name="Detail" mode="Transparent" fontName="Times New Roman"/>
+	<style name="Row" mode="Transparent" fontName="Times New Roman" pdfFontName="Times-Roman">
+		<conditionalStyle mode="Opaque" backcolor="#F0EFEF">
+			<conditionExpression><![CDATA[$V{REPORT_COUNT}%2 == 0]]></conditionExpression>
+		</conditionalStyle>
+	</style>
+	<query language="SQL"><![CDATA[SELECT id_order,
+	id_user,
+	status,
+	order_date,
+	total,
+	payment_method,
+	active
+FROM dbo."order" WHERE active='A']]></query>
+	<field name="id_order" class="java.lang.Integer">
+		<property name="com.jaspersoft.studio.field.name" value="id_order"/>
+		<property name="com.jaspersoft.studio.field.label" value="id_order"/>
+	</field>
+	<field name="id_user" class="java.lang.Integer">
+		<property name="com.jaspersoft.studio.field.name" value="id_user"/>
+		<property name="com.jaspersoft.studio.field.label" value="id_user"/>
+	</field>
+	<field name="status" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="status"/>
+		<property name="com.jaspersoft.studio.field.label" value="status"/>
+	</field>
+	<field name="order_date" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="order_date"/>
+		<property name="com.jaspersoft.studio.field.label" value="order_date"/>
+	</field>
+	<field name="total" class="java.math.BigDecimal">
+		<property name="com.jaspersoft.studio.field.name" value="total"/>
+		<property name="com.jaspersoft.studio.field.label" value="total"/>
+	</field>
+	<field name="payment_method" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="payment_method"/>
+		<property name="com.jaspersoft.studio.field.label" value="payment_method"/>
+	</field>
+	<field name="active" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="active"/>
+		<property name="com.jaspersoft.studio.field.label" value="active"/>
+	</field>
+	<background splitType="Stretch"/>
+	<title height="109" splitType="Stretch">
+		<element kind="rectangle" uuid="8947074f-f20f-42d7-86ee-54ec42a10a6d" x="-21" y="-1" width="843" height="108" backcolor="#E1BEBF">
+			<pen lineWidth="0.0"/>
+		</element>
+		<element kind="staticText" uuid="8b029337-e086-495b-b019-31c4ba858ee9" x="22" y="16" width="382" height="50" forecolor="#CC7081" fontName="SansSerif" fontSize="30.0" bold="true" hTextAlign="Left">
+			<text><![CDATA[Reporte de Ordenes]]></text>
+		</element>
+		<element kind="staticText" uuid="e8e21e75-5824-4104-ae38-ac0279ca2d89" x="22" y="60" width="219" height="40" forecolor="#AD6D73" fontName="SansSerif" fontSize="13.0" bold="false" hTextAlign="Left" vTextAlign="Middle">
+			<text><![CDATA[este reporte fue generado en:]]></text>
+		</element>
+		<element kind="textField" uuid="1e750dd3-fe0a-466c-9dca-1b19940faa50" x="200" y="60" width="194" height="40" forecolor="#AD6D73" fontName="SansSerif" fontSize="13.0" pattern="MMMM d, yyyy" hTextAlign="Left" vTextAlign="Middle">
+			<expression><![CDATA[new java.util.Date()]]></expression>
+		</element>
+		<element kind="image" uuid="b0648faf-89e3-4532-ae02-22738f7a8bd4" x="540" y="14" width="237" height="79">
+			<expression><![CDATA["https://drive.google.com/uc?id=1BHplq0DaSpBsD7gF74t6mr5rIEVoxg9w"]]></expression>
+		</element>
+	</title>
+	<pageHeader splitType="Stretch"/>
+	<columnHeader height="47" splitType="Stretch">
+		<element kind="staticText" uuid="f763c30d-b926-45ad-9648-df794497b1ca" mode="Opaque" x="8" y="11" width="76" height="35" forecolor="#FFFFFF" backcolor="#CC7078" fontName="SansSerif" fontSize="12.0" bold="false" hTextAlign="Center" vTextAlign="Middle" style="Column header">
+			<text><![CDATA[N°]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="7fe5360c-d7b4-46fe-96be-92e67eaee6c5"/>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			<box topPadding="6" leftPadding="10" bottomPadding="6" rightPadding="10" style="Column header">
+				<pen lineWidth="2.0" lineColor="#FFFFFF"/>
+			</box>
+		</element>
+		<element kind="staticText" uuid="cca28a35-b559-4e09-812c-6ffc5d3b9a62" mode="Opaque" x="83" y="11" width="85" height="35" forecolor="#CC7078" backcolor="#F1D3D5" fontName="SansSerif" fontSize="12.0" bold="false" hTextAlign="Center" vTextAlign="Middle" style="Column header">
+			<text><![CDATA[Usuario]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="6b6b0f70-66f9-4a70-8fb8-eaba4f8c966d"/>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			<box topPadding="6" leftPadding="10" bottomPadding="6" rightPadding="10" style="Column header">
+				<pen lineWidth="2.0" lineColor="#FFFFFF"/>
+			</box>
+		</element>
+		<element kind="staticText" uuid="bea86ccf-b3cc-4ab9-8f0c-a43519f9748a" mode="Opaque" x="168" y="11" width="132" height="35" forecolor="#CC7078" backcolor="#F1D3D5" fontName="SansSerif" fontSize="12.0" bold="false" hTextAlign="Center" vTextAlign="Middle" style="Column header">
+			<text><![CDATA[Estado]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="28997406-cf41-4da7-a560-0e6257f37bb9"/>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			<box topPadding="6" leftPadding="10" bottomPadding="6" rightPadding="10" style="Column header">
+				<pen lineWidth="2.0" lineColor="#FFFFFF"/>
+			</box>
+		</element>
+		<element kind="staticText" uuid="efc7cc81-4e8e-412f-aea7-2b43eedfb571" mode="Opaque" x="300" y="11" width="220" height="35" forecolor="#CC7078" backcolor="#F1D3D5" fontName="SansSerif" fontSize="12.0" bold="false" hTextAlign="Center" vTextAlign="Middle" style="Column header">
+			<text><![CDATA[Fecha]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="462d8440-a99a-41ad-bed2-d7e68c71ac79"/>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			<box topPadding="6" leftPadding="10" bottomPadding="6" rightPadding="10" style="Column header">
+				<pen lineWidth="2.0" lineColor="#FFFFFF"/>
+			</box>
+		</element>
+		<element kind="staticText" uuid="e397d3ce-645e-4888-8f1a-191bf6415945" mode="Opaque" x="520" y="11" width="134" height="35" forecolor="#CC7078" backcolor="#F1D3D5" fontName="SansSerif" fontSize="12.0" bold="false" hTextAlign="Center" vTextAlign="Middle" style="Column header">
+			<text><![CDATA[Total]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="9aa034cb-a936-49be-b12b-05e599ea7296"/>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			<box topPadding="6" leftPadding="10" bottomPadding="6" rightPadding="10" style="Column header">
+				<pen lineWidth="2.0" lineColor="#FFFFFF"/>
+			</box>
+		</element>
+		<element kind="staticText" uuid="80d67fb8-9e67-42c7-92e8-66a008aa75a7" mode="Opaque" x="656" y="11" width="140" height="35" forecolor="#CC7078" backcolor="#F1D3D5" fontName="SansSerif" fontSize="12.0" bold="false" hTextAlign="Center" vTextAlign="Middle" style="Column header">
+			<text><![CDATA[metodo de pago]]></text>
+			<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="0b000718-d6dc-4ea9-92fb-c5d625bb1416"/>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			<box topPadding="6" leftPadding="10" bottomPadding="6" rightPadding="10" style="Column header">
+				<pen lineWidth="2.0" lineColor="#FFFFFF"/>
+			</box>
+		</element>
+		<property name="com.jaspersoft.studio.unit.height" value="px"/>
+	</columnHeader>
+	<detail>
+		<band height="31" splitType="Stretch">
+			<element kind="frame" uuid="b50221b5-8254-440b-8c6f-1f0b138c9259" mode="Opaque" x="0" y="0" width="796" height="29" style="Row">
+				<element kind="textField" uuid="c00cb0e0-fa9e-4c71-b157-b0638ec40469" positionType="Float" mode="Opaque" x="8" y="0" width="75" height="30" backcolor="#D9B6B7" fontName="SansSerif" fontSize="10.0" textAdjust="StretchHeight" hTextAlign="Center" vTextAlign="Middle" style="Detail">
+					<expression><![CDATA[$F{id_order}]]></expression>
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="7fe5360c-d7b4-46fe-96be-92e67eaee6c5"/>
+					<box style="Detail">
+						<pen lineWidth="2.0" lineColor="#FFFFFF"/>
+					</box>
+				</element>
+				<element kind="textField" uuid="e8c18fdc-c683-46d9-b6cb-3ff868916bc9" positionType="Float" mode="Opaque" x="83" y="0" width="85" height="30" backcolor="#FEE9E3" fontName="SansSerif" fontSize="10.0" textAdjust="StretchHeight" hTextAlign="Center" vTextAlign="Middle" style="Detail">
+					<expression><![CDATA[$F{id_user}]]></expression>
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="6b6b0f70-66f9-4a70-8fb8-eaba4f8c966d"/>
+					<box style="Detail">
+						<pen lineWidth="2.0" lineColor="#FFFFFF"/>
+					</box>
+				</element>
+				<element kind="textField" uuid="3b88ee4c-0bd8-4eba-9273-4d69f3321640" positionType="Float" mode="Opaque" x="168" y="0" width="132" height="30" backcolor="#FEE9E3" fontName="SansSerif" fontSize="10.0" textAdjust="StretchHeight" hTextAlign="Center" vTextAlign="Middle" style="Detail">
+					<expression><![CDATA[$F{status}]]></expression>
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="28997406-cf41-4da7-a560-0e6257f37bb9"/>
+					<box style="Detail">
+						<pen lineWidth="2.0" lineColor="#FFFFFF"/>
+					</box>
+				</element>
+				<element kind="textField" uuid="a3b93009-3dae-420d-a5bb-8c159028fd7b" positionType="Float" mode="Opaque" x="300" y="0" width="220" height="30" backcolor="#FEE9E3" fontName="SansSerif" fontSize="10.0" textAdjust="StretchHeight" pattern="M/d/yy h:mm a" hTextAlign="Center" vTextAlign="Middle" style="Detail">
+					<expression><![CDATA[$F{order_date}.substring(0, 16)]]></expression>
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="462d8440-a99a-41ad-bed2-d7e68c71ac79"/>
+					<box style="Detail">
+						<pen lineWidth="2.0" lineColor="#FFFFFF"/>
+					</box>
+				</element>
+				<element kind="textField" uuid="dc9c5c6b-7176-44bd-858c-900bdbc06104" positionType="Float" mode="Opaque" x="520" y="0" width="134" height="30" backcolor="#FEE9E3" fontName="SansSerif" fontSize="10.0" textAdjust="StretchHeight" hTextAlign="Center" vTextAlign="Middle" style="Detail">
+					<expression><![CDATA[$F{total}]]></expression>
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="9aa034cb-a936-49be-b12b-05e599ea7296"/>
+					<box style="Detail">
+						<pen lineWidth="2.0" lineColor="#FFFFFF"/>
+					</box>
+				</element>
+				<element kind="textField" uuid="07e72476-65db-48ba-9300-3f6d17c8142e" positionType="Float" mode="Opaque" x="656" y="0" width="140" height="30" backcolor="#FEE9E3" fontName="SansSerif" fontSize="10.0" textAdjust="StretchHeight" hTextAlign="Center" vTextAlign="Middle" style="Detail">
+					<expression><![CDATA[$F{payment_method}]]></expression>
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="0b000718-d6dc-4ea9-92fb-c5d625bb1416"/>
+					<box style="Detail">
+						<pen lineWidth="2.0" lineColor="#FFFFFF"/>
+					</box>
+				</element>
+			</element>
+		</band>
+	</detail>
+	<pageFooter height="48" splitType="Stretch">
+		<element kind="rectangle" uuid="49ca952a-b350-44d3-8d2e-a37fd215fae2" x="-20" y="5" width="842" height="42" backcolor="#E1BEBF">
+			<pen lineWidth="0.0"/>
+		</element>
+		<element kind="textField" uuid="4ef64363-67c4-4c8d-9f57-2eecc4be6fb0" x="541" y="11" width="188" height="30" forecolor="#AD6D73" markup="styled" fontName="SansSerif" fontSize="12.0" bold="true" hTextAlign="Right" vTextAlign="Middle">
+			<expression><![CDATA["Pagina " + $V{PAGE_NUMBER}]]></expression>
+		</element>
+		<element kind="textField" uuid="d7802fc3-0126-4365-9ba4-d7897ab5f190" x="730" y="11" width="63" height="30" forecolor="#AD6D73" markup="styled" fontName="SansSerif" fontSize="12.0" evaluationTime="Report" bold="true" hTextAlign="Left" vTextAlign="Middle">
+			<expression><![CDATA[" de " + $V{PAGE_NUMBER}]]></expression>
+		</element>
+		<element kind="staticText" uuid="34ef91cf-3006-48cb-9e9d-01da2fa303b9" x="8" y="11" width="301" height="30" forecolor="#B98084" fontName="SansSerif" fontSize="11.0" bold="true" hTextAlign="Left" vTextAlign="Middle">
+			<text><![CDATA[Hecho con mucho amor - Farmacia santa rita 2025]]></text>
+		</element>
+	</pageFooter>
+	<summary splitType="Stretch"/>
+</jasperReport>
