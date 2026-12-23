@@ -1,0 +1,198 @@
+<!-- Created with Jaspersoft Studio version 7.0.3.final using JasperReports Library version 7.0.3-41034ca841d452f3305ba55b9042260aaa1ab5dd  -->
+<jasperReport name="Blank_A4_Landscape" language="java" pageWidth="842" pageHeight="595" orientation="Landscape" columnWidth="802" leftMargin="20" rightMargin="20" topMargin="0" bottomMargin="0" uuid="30c0a28e-2af1-43c3-8ed0-1fcccbb93ac6">
+	<property name="com.jaspersoft.studio.data.sql.tables" value="IkZBQlJJWklPIi4iVVNVQVJJTyIgQVMgLDE1MiwxODgsMzI5YjNiYTQtYmQ5ZC00MjhjLTg4ODMt&#xa;M2UwNDk4NTI1NDcxOw=="/>
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="Santarita"/>
+	<query language="SQL"><![CDATA[SELECT "ID_USER",
+	"NAMES",
+	"LAST_NAMES",
+	"EMAIL",
+	"PHONE_NUMBER",
+	"DNI",
+	"REGISTRATION_DATE",
+	"DOCUMENT_TYPE",
+	"DOCUMENT_NUMBER",
+	"ACTIVE"
+FROM "FABRIZIO"."USUARIO"]]></query>
+	<field name="ID_USER" class="java.math.BigDecimal">
+		<property name="com.jaspersoft.studio.field.name" value="ID_USER"/>
+		<property name="com.jaspersoft.studio.field.label" value="ID_USER"/>
+	</field>
+	<field name="NAMES" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="NAMES"/>
+		<property name="com.jaspersoft.studio.field.label" value="NAMES"/>
+	</field>
+	<field name="LAST_NAMES" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="LAST_NAMES"/>
+		<property name="com.jaspersoft.studio.field.label" value="LAST_NAMES"/>
+	</field>
+	<field name="EMAIL" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="EMAIL"/>
+		<property name="com.jaspersoft.studio.field.label" value="EMAIL"/>
+	</field>
+	<field name="PHONE_NUMBER" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="PHONE_NUMBER"/>
+		<property name="com.jaspersoft.studio.field.label" value="PHONE_NUMBER"/>
+	</field>
+	<field name="DNI" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="DNI"/>
+		<property name="com.jaspersoft.studio.field.label" value="DNI"/>
+	</field>
+	<field name="REGISTRATION_DATE" class="java.sql.Timestamp">
+		<property name="com.jaspersoft.studio.field.name" value="REGISTRATION_DATE"/>
+		<property name="com.jaspersoft.studio.field.label" value="REGISTRATION_DATE"/>
+	</field>
+	<field name="DOCUMENT_TYPE" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="DOCUMENT_TYPE"/>
+		<property name="com.jaspersoft.studio.field.label" value="DOCUMENT_TYPE"/>
+	</field>
+	<field name="DOCUMENT_NUMBER" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="DOCUMENT_NUMBER"/>
+		<property name="com.jaspersoft.studio.field.label" value="DOCUMENT_NUMBER"/>
+	</field>
+	<field name="ACTIVE" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="ACTIVE"/>
+		<property name="com.jaspersoft.studio.field.label" value="ACTIVE"/>
+	</field>
+	<background splitType="Stretch"/>
+	<title height="107" splitType="Stretch">
+		<element kind="rectangle" uuid="a3d46bb8-15b1-4d38-b543-bfa53f9918f6" x="-21" y="-1" width="843" height="108" backcolor="#E1BEBF">
+			<pen lineWidth="0.0"/>
+		</element>
+		<element kind="staticText" uuid="b6e99035-a7e8-43b9-8a36-ba98107a2c99" x="22" y="16" width="382" height="50" forecolor="#CC7081" fontName="SansSerif" fontSize="30.0" bold="true" hTextAlign="Left">
+			<text><![CDATA[Reporte de usuarios]]></text>
+		</element>
+		<element kind="staticText" uuid="ae4471a9-be9d-4fe6-93ad-1d7ea126e812" x="22" y="73" width="228" height="20" forecolor="#AD6D73" fontName="SansSerif" fontSize="15.0" bold="false" hTextAlign="Left" vTextAlign="Bottom">
+			<text><![CDATA[este reporte fue generado en:]]></text>
+		</element>
+		<element kind="textField" uuid="bfe66fa2-f2e1-44d7-8795-3bc39ed35027" x="226" y="73" width="194" height="20" forecolor="#AD6D73" fontName="SansSerif" fontSize="15.0" pattern="MMMM d, yyyy" hTextAlign="Left" vTextAlign="Bottom">
+			<expression><![CDATA[new java.util.Date()]]></expression>
+		</element>
+		<element kind="image" uuid="75ec5b18-b4ac-476b-a38e-790861689d6b" x="540" y="14" width="237" height="79">
+			<expression><![CDATA["https://drive.google.com/uc?id=1BHplq0DaSpBsD7gF74t6mr5rIEVoxg9w"]]></expression>
+		</element>
+	</title>
+	<columnHeader height="43" splitType="Stretch">
+		<element kind="rectangle" uuid="2e63dc7e-104e-463e-a94c-9b603ff99141" x="9" y="8" width="75" height="35" forecolor="#FFFFFF" backcolor="#CC7078">
+			<pen lineWidth="2.0"/>
+		</element>
+		<element kind="staticText" uuid="ba4e68a9-3d79-4d4b-9ecd-7aa00accb670" x="16" y="9" width="60" height="33" forecolor="#FFFFFF" fontSize="12.0" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[ID]]></text>
+		</element>
+		<element kind="rectangle" uuid="c4d226f3-2b72-44b9-b8a8-c4a392515357" x="83" y="8" width="97" height="35" forecolor="#FFFFFF" backcolor="#EFD1D3">
+			<pen lineWidth="2.0"/>
+		</element>
+		<element kind="staticText" uuid="2df83c33-5cee-4bfd-87ef-16cebf81d199" x="89" y="9" width="84" height="33" forecolor="#CC7078" backcolor="#EFD1D3" fontSize="12.0" bold="false" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[Nombre]]></text>
+		</element>
+		<element kind="rectangle" uuid="9ff644c4-3635-4d26-b9e9-bef4852e24ca" x="180" y="8" width="99" height="35" forecolor="#FFFFFF" backcolor="#EFD1D3">
+			<pen lineWidth="2.0"/>
+		</element>
+		<element kind="staticText" uuid="4bacb7f1-7dfc-45b7-9b98-8b7b094d377e" x="188" y="9" width="87" height="33" forecolor="#CC7078" backcolor="#EFD1D3" fontSize="12.0" bold="false" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[Apellidos]]></text>
+		</element>
+		<element kind="rectangle" uuid="55b535ca-f512-41b8-a209-78c7333b33b2" x="280" y="8" width="139" height="35" forecolor="#FFFFFF" backcolor="#EFD1D3">
+			<pen lineWidth="2.0"/>
+		</element>
+		<element kind="rectangle" uuid="9c37859d-04a9-4d23-9f91-58f8af23a427" x="420" y="8" width="89" height="35" forecolor="#FFFFFF" backcolor="#EFD1D3">
+			<pen lineWidth="2.0"/>
+		</element>
+		<element kind="rectangle" uuid="f922580d-a681-4cdd-a65e-489219ccc111" x="509" y="8" width="73" height="35" forecolor="#FFFFFF" backcolor="#EFD1D3">
+			<pen lineWidth="2.0"/>
+		</element>
+		<element kind="rectangle" uuid="d85aeac9-b246-402e-9ed7-09f84d5e2070" x="582" y="8" width="127" height="35" forecolor="#FFFFFF" backcolor="#EFD1D3">
+			<pen lineWidth="2.0"/>
+		</element>
+		<element kind="rectangle" uuid="4118745d-d94c-44c3-8b0a-86d2a4c91af3" x="710" y="8" width="85" height="35" forecolor="#FFFFFF" backcolor="#EFD1D3">
+			<pen lineWidth="2.0"/>
+		</element>
+		<element kind="staticText" uuid="bde6bb87-e645-45da-a1e0-996eecc24edd" x="280" y="9" width="138" height="33" forecolor="#CC7078" backcolor="#EFD1D3" fontSize="12.0" bold="false" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[Email]]></text>
+		</element>
+		<element kind="staticText" uuid="5a312172-2a10-4dc6-b3cd-70d5cd4a234f" x="427" y="9" width="74" height="33" forecolor="#CC7078" backcolor="#EFD1D3" fontSize="12.0" bold="false" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[Numero]]></text>
+		</element>
+		<element kind="staticText" uuid="b05619a4-bcdb-46e4-be94-8f5936aefaf9" x="509" y="10" width="72" height="33" forecolor="#CC7078" backcolor="#EFD1D3" fontSize="12.0" bold="false" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[Tipo doc.]]></text>
+		</element>
+		<element kind="staticText" uuid="5ff12d1e-d564-483c-a25f-8da9630e349f" x="582" y="9" width="128" height="33" forecolor="#CC7078" backcolor="#EFD1D3" fontSize="12.0" bold="false" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[Numero de documento]]></text>
+		</element>
+		<element kind="staticText" uuid="1853fa22-144a-4a1b-827e-cd9a90a7c2aa" x="720" y="9" width="65" height="33" forecolor="#CC7078" backcolor="#EFD1D3" fontSize="12.0" bold="false" hTextAlign="Center" vTextAlign="Middle">
+			<text><![CDATA[Activo]]></text>
+		</element>
+	</columnHeader>
+	<detail>
+		<band height="31" splitType="Stretch">
+			<element kind="rectangle" uuid="13d95f7c-f31a-4a78-b18d-517375734d3c" x="709" y="1" width="87" height="30" forecolor="#FFFFFF" backcolor="#FEE9E3">
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<pen lineWidth="2.0"/>
+			</element>
+			<element kind="rectangle" uuid="d00b5429-2a26-4541-a995-8f6d955b4281" x="582" y="1" width="127" height="30" forecolor="#FFFFFF" backcolor="#FEE9E3">
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<pen lineWidth="2.0"/>
+			</element>
+			<element kind="rectangle" uuid="c7fb960a-dc71-416b-b38a-e3d365a56b6f" x="509" y="1" width="71" height="30" forecolor="#FFFFFF" backcolor="#FEE9E3">
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<pen lineWidth="2.0"/>
+			</element>
+			<element kind="rectangle" uuid="97f65f9c-b66c-4a7b-9354-cd81f15018c3" x="421" y="1" width="89" height="30" forecolor="#FFFFFF" backcolor="#FEE9E3">
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<pen lineWidth="2.0"/>
+			</element>
+			<element kind="rectangle" uuid="0c1a8b2e-434b-4f69-888b-cdfa86f03dd2" x="280" y="1" width="139" height="30" forecolor="#FFFFFF" backcolor="#FEE9E3">
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<pen lineWidth="2.0"/>
+			</element>
+			<element kind="rectangle" uuid="76476018-f3db-4dda-9cde-53d8612a31f2" x="181" y="1" width="99" height="30" forecolor="#FFFFFF" backcolor="#FEE9E3">
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<pen lineWidth="2.0"/>
+			</element>
+			<element kind="rectangle" uuid="9817b25b-79b9-4dfe-aea4-f7973758fd67" x="84" y="1" width="95" height="30" forecolor="#FFFFFF" backcolor="#FEE9E3">
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<pen lineWidth="2.0"/>
+			</element>
+			<element kind="rectangle" uuid="d916630b-d4c2-4f2e-934c-22b8a568efae" x="10" y="1" width="75" height="30" forecolor="#FFFFFF" backcolor="#D9B6B7">
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<pen lineWidth="2.0"/>
+			</element>
+			<element kind="textField" uuid="735e89a9-4429-4331-91b8-cb7ab65b20ce" x="11" y="1" width="72" height="30" fontSize="9.0" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$F{ID_USER}]]></expression>
+			</element>
+			<element kind="textField" uuid="a9c836c7-1982-4765-a31e-58bed15ba48c" x="85" y="1" width="95" height="30" fontSize="9.0" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$F{NAMES}]]></expression>
+			</element>
+			<element kind="textField" uuid="fdb8b5eb-eb17-4de5-a6e5-82b3f590da1d" x="181" y="1" width="98" height="30" fontSize="9.0" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$F{LAST_NAMES}]]></expression>
+			</element>
+			<element kind="textField" uuid="6f52cad4-d113-46a5-aa44-c00cc6f1c6f7" x="423" y="1" width="83" height="30" fontSize="9.0" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$F{PHONE_NUMBER}]]></expression>
+			</element>
+			<element kind="textField" uuid="46b379f8-3322-48eb-8d72-d52fc0076698" x="582" y="0" width="127" height="30" fontSize="9.0" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$F{DOCUMENT_NUMBER}]]></expression>
+			</element>
+			<element kind="textField" uuid="37c7f472-7121-4a1e-9907-f843d1b3894f" x="730" y="1" width="45" height="30" fontSize="9.0" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$F{ACTIVE}]]></expression>
+			</element>
+			<element kind="textField" uuid="13ab3e69-a61f-4e85-a904-ebf38f5a0b76" x="280" y="1" width="138" height="30" fontSize="9.0" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$F{EMAIL}]]></expression>
+			</element>
+			<element kind="textField" uuid="4003476f-982b-445b-ae64-55a243ed471a" x="509" y="1" width="72" height="30" fontSize="9.0" hTextAlign="Center" vTextAlign="Middle">
+				<expression><![CDATA[$F{DOCUMENT_TYPE}]]></expression>
+			</element>
+		</band>
+	</detail>
+	<pageFooter height="47" splitType="Stretch">
+		<element kind="rectangle" uuid="0b48ee3c-bd7d-4015-af05-4fbcfe09360a" x="-20" y="5" width="842" height="42" backcolor="#E1BEBF">
+			<pen lineWidth="0.0"/>
+		</element>
+		<element kind="textField" uuid="48d8bcec-e061-4e6f-8053-532e1b3113cd" x="552" y="11" width="188" height="30" forecolor="#AD6D73" markup="styled" fontName="SansSerif" fontSize="10.0" bold="true" hTextAlign="Right" vTextAlign="Middle">
+			<expression><![CDATA["Pagina " + $V{PAGE_NUMBER}]]></expression>
+		</element>
+		<element kind="textField" uuid="dc859341-917f-468d-83af-43b872babc2d" x="740" y="11" width="53" height="30" forecolor="#AD6D73" markup="styled" fontName="SansSerif" fontSize="10.0" evaluationTime="Report" bold="true" hTextAlign="Left" vTextAlign="Middle">
+			<expression><![CDATA[" de " + $V{PAGE_NUMBER}]]></expression>
+		</element>
+		<element kind="staticText" uuid="17694177-ef4b-4b6b-881e-57ce0aac75a4" x="8" y="11" width="301" height="30" forecolor="#B98084" fontName="SansSerif" fontSize="9.0" bold="true" hTextAlign="Left" vTextAlign="Middle">
+			<text><![CDATA[Hecho con mucho amor - Farmacia santa rita 2025]]></text>
+		</element>
+	</pageFooter>
+</jasperReport>
